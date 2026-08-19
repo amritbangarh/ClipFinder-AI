@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.venv/
+.env
+backend/.env
+
+# Uploads and generated data (keep folders, ignore contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/data/frames/*
+!backend/data/frames/.gitkeep
+backend/data/videos.json
+backend/data/clips/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/

@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+pydantic-settings==2.7.0
+openai==1.58.1
+google-generativeai==0.8.3
+aiofiles==24.1.0
+pillow==11.0.0
+python-dotenv==1.0.1
+httpx==0.28.1
+numpy==2.2.1
+sentence-transformers==3.3.1
+torch>=2.5.0
+easyocr==1.7.2
+opencv-python-headless==5.0.0.93
